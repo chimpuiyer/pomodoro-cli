@@ -1,0 +1,10 @@
+{
+  "name": "pomodoro-cli",
+  "version": "1.0.0",
+  "description": "Terminal pomodoro timer with progress bar, bell, and session summary",
+  "type": "module",
+  "bin": { "pomodoro": "./pomodoro.mjs" },
+  "engines": { "node": ">=18" },
+  "keywords": ["pomodoro", "timer", "focus", "cli"],
+  "license": "MIT"
+}
